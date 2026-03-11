@@ -14,7 +14,7 @@
   "devDependencies": {
     "@sap-ux/ui5-middleware-fe-mockserver": "2",
     "@sap/ux-ui5-tooling": "1",
-    "@ui5/cli": "^3.0.0"
+    "@ui5/cli": "^4.0.47"
   },
   "scripts": {
     "start": "fiori run --open \"test/flpSandbox.html?sap-client=250&sap-ui-xx-viewCache=false#decproschulungchramr-display\"",
